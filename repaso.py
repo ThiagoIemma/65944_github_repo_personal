@@ -16,5 +16,10 @@ numero2 = input("Ingrese el segundo numero: ")
 
 suma = numero1 + numero2
 
+#Multiplicar los numeros
+producto = numero1 + numero2
+
+
+
 #Mostrar resultados
-print(f"el resultado de la suma es: {suma}")
+print(f"el resultado de la suma es: {suma} y el pruducto {producto}")

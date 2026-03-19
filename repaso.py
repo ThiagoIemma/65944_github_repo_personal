@@ -17,7 +17,7 @@ numero2 = int(input("Ingrese el segundo numero: "))
 suma = numero1 + numero2
 
 #Multiplicar los numeros
-producto = numero1 + numero2
+producto = numero1 * numero2
 
 
 
